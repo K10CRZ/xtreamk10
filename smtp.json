@@ -1,0 +1,9 @@
+{
+  "smtp_host": "localhost",
+  "smtp_port": 25,
+  "smtp_secure": "none-local",
+  "smtp_user": "suporte@scriptteste.cyberplayer.com.br",
+  "smtp_pass": "suporteadmin",
+  "from_email": "suporte@cyberplayer.com.br",
+  "from_name": "Cyber Player"
+}

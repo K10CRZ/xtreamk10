@@ -1,0 +1,130 @@
+2026-03-05 21:04:09	187.33.161.50	GET	Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36	/get.php?username=846907&password=173298&type=m3u_plus&output=ts
+2026-03-05 21:05:14	2804:6ba8:401:6a00:f101:f03c:7783:6ac0	GET	Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36	/get.php?username=james&password=james&type=m3u_plus&output=ts
+2026-03-05 21:07:28	2804:6ba8:401:6a00:f101:f03c:7783:6ac0	GET	Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36	/get.php?username=james&password=james&type=m3u_plus&output=m3u8
+2026-03-05 21:10:24	2804:6ba8:401:6a00:f101:f03c:7783:6ac0	GET	Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36	/get.php?username=james&password=james&idmode=epg
+2026-03-05 21:10:52	2804:6ba8:401:6a00:f101:f03c:7783:6ac0	GET	Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36	/get.php?username=james&password=james&idmode=epg&compat=dream
+2026-03-05 21:16:44	2804:6ba8:401:6a00:28d5:3fe5:15ca:fdc5	GET	WhatsApp/2.23.20.0	/get.php?username=james&password=james&idmode=epg&compat=dream
+2026-03-05 21:16:58	187.33.161.50	GET	Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36	/get.php?username=james&password=james&idmode=epg&compat=dream
+2026-03-05 21:18:52	2804:6ba8:401:6a00:f101:f03c:7783:6ac0	GET	Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36	/get.php?username=james&password=james&type=m3u_plus&output=m3u8
+2026-03-05 21:19:37	2804:6ba8:401:6a00:f101:f03c:7783:6ac0	GET	Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36	/m3u-ts/james/james
+2026-03-05 21:20:23	2804:6ba8:401:6a00:f101:f03c:7783:6ac0	GET	Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36	/m3u-epg-ts/james/james
+2026-03-05 21:20:57	2804:6ba8:401:6a00:f101:f03c:7783:6ac0	GET	Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36	/m3u-epg-m3u8/james/james
+2026-03-05 21:21:15	2804:6ba8:401:6a00:f101:f03c:7783:6ac0	GET	Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36	/m3u-dream-ts/james/james
+2026-03-05 21:21:33	2804:6ba8:401:6a00:f101:f03c:7783:6ac0	GET	Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36	/m3u-dream-m3u8/james/james
+2026-03-05 21:27:12	2804:6ba8:401:6a00:f101:f03c:7783:6ac0	GET	Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36	/get.php?username=james&password=james&type=m3u_plus&output=ts
+2026-03-05 21:28:12	2804:6ba8:401:6a00:f101:f03c:7783:6ac0	GET	Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36	/get.php?username=james&password=james&type=m3u_plus&output=m3u8
+2026-03-05 21:29:02	2804:6ba8:401:6a00:f101:f03c:7783:6ac0	GET	Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36	/get.php?username=james&password=james&type=m3u_plus&output=m3u8&idmode=numeric
+2026-03-05 21:31:57	2804:6ba8:401:6a00:f101:f03c:7783:6ac0	GET	Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36	/get.php?username=james&password=james&type=m3u_plus&output=ts
+2026-03-05 21:35:41	2804:6ba8:401:6a00:f101:f03c:7783:6ac0	GET	Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36	/get.php?username=james&password=james&type=m3u_plus&output=m3u8
+2026-03-05 21:37:50	2804:6ba8:401:6a00:f101:f03c:7783:6ac0	GET	Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36	/get.php?username=james&password=james&type=m3u_plus&output=m3u8
+2026-03-05 21:38:38	2804:6ba8:401:6a00:f101:f03c:7783:6ac0	GET	Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36	/get.php?username=james&password=james&type=m3u_plus&output=m3u8
+2026-03-05 21:43:49	2804:6ba8:401:6a00:f101:f03c:7783:6ac0	GET	VLC/3.0.21 LibVLC/3.0.21	/get.php?username=james&password=james&type=m3u_plus&output=m3u8
+2026-03-05 21:51:54	2804:6ba8:401:6a00:f101:f03c:7783:6ac0	GET	VLC/3.0.21 LibVLC/3.0.21	/get.php?username=972643&password=819543&type=m3u_plus&output=m3u8
+2026-03-05 22:23:17	190.107.160.88	GET	Dart/3.3 (dart:io)	/get.php?username=testelista&password=testelista
+2026-03-05 22:31:42	2804:6ba8:401:6a00:28d5:3fe5:15ca:fdc5	GET	WhatsApp/2.23.20.0	/get.php?username=james&password=james&type=m3u_plus&output=ts
+2026-03-06 00:04:52	2804:6ba8:401:6a00:f101:f03c:7783:6ac0	GET	VLC/3.0.21 LibVLC/3.0.21	/get.php?username=561029&password=561029&type=m3u_plus&output=ts
+2026-03-06 00:05:01	2804:6ba8:401:6a00:f101:f03c:7783:6ac0	GET	Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36	/get.php?username=561029&password=561029&type=m3u_plus&output=ts
+2026-03-06 12:14:51	2804:6ba8:401:6a00:d4c8:17a2:d8d1:93c7	GET	Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36	/get.php?username=james&password=james&type=m3u_plus&output=m3u8
+2026-03-12 18:19:27	2804:6ba8:407:d200:82:fc6d:161d:6748	GET	Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36	/get.php?username=teste&password=teste&type=m3u_plus&output=m3u8
+2026-03-12 18:21:06	2804:6ba8:407:d200:82:fc6d:161d:6748	GET	Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36	/get.php?username=teste&password=teste&type=m3u_plus&output=m3u8
+2026-03-12 18:55:22	187.33.161.50	GET	WhatsApp/2.2606.102 W	/get.php?username=reis&password=reis&type=m3u_plus&output=ts
+2026-03-13 11:52:06	2804:6ba8:407:d200:94eb:c0a8:132:c4ee	GET	VLC/3.0.21 LibVLC/3.0.21	/get.php?username=teste&password=teste&type=m3u_plus&output=m3u8
+2026-03-13 13:40:07	2804:6ba8:407:d200:94eb:c0a8:132:c4ee	GET	VLC/3.0.21 LibVLC/3.0.21	/get.php?username=teste&password=teste&type=m3u_plus&output=ts
+2026-03-13 14:03:20	2804:6ba8:407:d200:94eb:c0a8:132:c4ee	GET	VLC/3.0.21 LibVLC/3.0.21	/get.php?username=meurei&password=meurei1&type=m3u_plus&output=m3u8
+2026-03-13 14:29:04	2804:6ba8:407:d200:94eb:c0a8:132:c4ee	GET	VLC/3.0.21 LibVLC/3.0.21	/get.php?username=meurei01&password=meurei01&type=m3u_plus&output=m3u8
+2026-03-13 14:30:09	2804:6ba8:407:d200:94eb:c0a8:132:c4ee	GET	VLC/3.0.21 LibVLC/3.0.21	/get.php?username=meurei01&password=meurei01&type=m3u_plus&output=m3u8
+2026-03-13 14:30:44	2804:6ba8:407:d200:94eb:c0a8:132:c4ee	GET	VLC/3.0.21 LibVLC/3.0.21	/get.php?username=meurei01&password=meurei01&type=m3u_plus&output=m3u8
+2026-03-13 14:32:04	2804:6ba8:407:d200:94eb:c0a8:132:c4ee	GET	VLC/3.0.21 LibVLC/3.0.21	/get.php?username=meurei01&password=meurei01&type=m3u_plus&output=m3u8
+2026-03-13 15:32:59	2804:6ba8:407:d200:94eb:c0a8:132:c4ee	GET	VLC/3.0.21 LibVLC/3.0.21	/get.php?username=rtererererer&password=rtererererer&type=m3u_plus&output=m3u8
+2026-03-18 11:08:07	190.107.160.189	GET	VLC/3.0.21 LibVLC/3.0.21	/get.php?username=526904&password=356240&type=m3u_plus&output=ts
+2026-03-18 13:38:59	190.107.160.189	GET	VLC/3.0.21 LibVLC/3.0.21	/get.php?username=teste&password=teste&type=m3u_plus&output=m3u8
+2026-03-19 15:04:16	190.107.160.189	GET	VLC/3.0.21 LibVLC/3.0.21	/get.php?username=teste&password=teste&type=m3u_plus&output=m3u8
+2026-03-25 04:15:32	138.0.145.176	GET	Mozilla/5.0 (Windows NT 6.3; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36 Edg/109.0.1518.140	/get.php?username=teste&password=teste&type=m3u_plus&output=ts
+2026-03-31 13:01:08	187.40.10.1	GET	WhatsApp/2.23.20.0	/get.php?username=junior&password=junior&type=m3u_plus&output=m3u8
+2026-04-02 11:21:26	187.40.10.1	GET	WhatsApp/2.23.20.0	/get.php?username=daniel2026&password=daniel2026&type=m3u_plus&output=ts
+2026-04-02 11:21:41	187.40.10.1	GET	WhatsApp/2.23.20.0	/get.php?username=daniel2026&password=daniel2026&type=m3u_plus&output=ts
+2026-04-02 11:33:47	187.40.10.1	GET	Dalvik/2.1.0 (Linux; U; Android 13; 23122PCD1G Build/TKQ1.221114.001)	/get.php?username=junior1234&password=junior&type=m3u_plus&output=ts
+2026-04-02 11:33:54	187.40.10.1	GET	Dalvik/2.1.0 (Linux; U; Android 13; 23122PCD1G Build/TKQ1.221114.001)	/get.php?username=junior1234&password=junior&type=m3u_plus&output=ts
+2026-04-08 23:22:34	190.102.46.209	GET	Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.3 Mobile/15E148 Safari/604.1	/get.php?username=dada&password=dada&type=m3u_plus&output=ts
+2026-04-09 11:39:15	189.37.77.159	GET	Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0	/get.php?username=testebr&password=testebr&type=m3u_plus&output=ts
+2026-04-09 11:39:18	189.37.77.159	GET	Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0	/get.php?username=testebr&password=testebr&type=m3u_plus&output=ts
+2026-04-09 13:12:29	191.26.134.143	GET	WhatsApp/2.23.20.0	/m3u-m3u8/testebr/testebr
+2026-04-09 13:12:30	191.26.134.143	GET	WhatsApp/2.23.20.0	/m3u-m3u8/testebr/test
+2026-04-09 13:12:50	191.26.134.143	GET	WhatsApp/2.23.20.0	/m3u-m3u8/testebr/testebr
+2026-04-09 13:13:05	187.40.10.1	GET	Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36	/get.php?username=testebr&password=testebr&type=m3u_plus&output=m3u8
+2026-04-09 13:13:14	191.26.134.143	GET	WhatsApp/2.23.20.0	/get.php?username=testebr&password=testebr&type=m3u_plus&output=m3u8
+2026-04-09 13:13:23	191.26.134.143	GET	WhatsApp/2.23.20.0	/get.php?username=testebr&password=testebr&type=m3u_plus&output
+2026-04-09 13:13:24	191.26.134.143	GET	WhatsApp/2.23.20.0	/get.php?username=testebr&password=testebr&type=m3u_plus&output=
+2026-04-09 13:13:26	191.26.134.143	GET	WhatsApp/2.23.20.0	/get.php?username=testebr&password=testebr&type=m3u_plus&output=M3U
+2026-04-09 13:13:28	191.26.134.143	GET	WhatsApp/2.23.20.0	/get.php?username=testebr&password=testebr&type=m3u_plus&output=
+2026-04-09 13:13:30	191.26.134.143	GET	WhatsApp/2.23.20.0	/get.php?username=testebr&password=testebr&type=m3u_plus&output=m3u8
+2026-04-09 15:47:27	85.242.188.83	GET	Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0	/get.php?username=840356&password=591403&type=m3u_plus&output=m3u8
+2026-04-09 15:48:02	85.242.188.83	GET	Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0	/m3u-ts/840356/591403
+2026-04-09 16:02:47	85.242.188.83	GET	Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0	/m3u-ts/840356/591403
+2026-04-09 16:13:17	85.242.188.83	GET	Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0	/get.php?username=840356&password=591403&type=m3u_plus&output=m3u8
+2026-04-09 16:13:23	85.242.188.83	GET	Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0	/get.php?username=840356&password=591403&type=m3u_plus&output=ts
+2026-04-09 16:24:09	85.242.188.83	GET	Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0	/get.php?username=840356&password=591403&type=m3u_plus&output=m3u8
+2026-04-09 16:32:15	85.242.188.83	GET	Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0	/get.php?username=840356&password=591403&type=m3u_plus&output=ts
+2026-04-09 16:34:59	85.242.188.83	GET	Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0	/get.php?username=840356&password=591403&type=m3u_plus&output=m3u8
+2026-04-09 16:35:07	85.242.188.83	GET	Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0	/get.php?username=840356&password=591403&type=m3u_plus&output=m3u8
+2026-04-09 16:35:13	85.242.188.83	GET	Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36 Edg/146.0.0.0	/get.php?username=840356&password=591403&type=m3u_plus&output=m3u8
+2026-04-09 16:42:09	191.56.48.18	GET	WhatsApp/2.23.20.0	/get.php?username=840356&password=591403&type=m3u_plus&output=ts
+2026-04-09 16:50:27	187.40.10.1	GET	Mozilla/5.0 (Web0S; Linux/SmartTV) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/94.0.4606.128 Safari/537.36 WebAppManager	/get.php?username=juniorbr&password=juniorbr&type=m3u_plus&output=m3u8
+2026-04-11 08:54:58	190.107.161.171	GET	WhatsApp/2.23.20.0	/get.php?username=clienteportugal&password=clienteportugal&type=m3u_plus&output=ts
+2026-04-11 10:37:32	190.107.161.171	GET	WhatsApp/2.23.20.0	/get.php?username=864023&password=304982&type=m3u_plus&output=ts
+2026-04-11 10:39:36	85.242.182.198	GET	Dalvik/2.1.0 (Linux; U; Android 14; Android Build/Android)	/get.php?username=864023&password=304982&type=m3u_plus&output=ts/get.php?username=&password=&type=m3u_plus&output=ts
+2026-04-11 10:40:53	190.107.161.171	GET	VLC/3.0.21 LibVLC/3.0.21	/get.php?username=864023&password=304982&type=m3u_plus&output=ts
+2026-04-11 10:40:53	190.107.161.171	GET	VLC/3.0.21 LibVLC/3.0.21	/get.php?username=864023&password=304982&type=m3u_plus&output=ts
+2026-04-11 10:41:10	85.242.182.198	GET	Dalvik/2.1.0 (Linux; U; Android 14; Android Build/Android)	/get.php?username=864023&password=304982&type=m3u_plus&output=ts/get.php?username=&password=&type=m3u_plus&output=ts
+2026-04-11 10:41:11	190.107.161.171	GET	VLC/3.0.21 LibVLC/3.0.21	/get.php?username=864023&password=304982&type=m3u_plus&output=ts
+2026-04-11 10:41:17	85.242.182.198	GET	Dalvik/2.1.0 (Linux; U; Android 14; Android Build/Android)	/get.php?username=864023&password=304982&type=m3u_plus&output=ts/get.php?username=&password=&type=m3u_plus&output=ts
+2026-04-11 10:42:14	190.107.161.171	GET	VLC/3.0.21 LibVLC/3.0.21	/get.php?username=864023&password=304982&type=m3u_plus&output=ts
+2026-04-11 10:42:14	190.107.161.171	GET	VLC/3.0.21 LibVLC/3.0.21	/get.php?username=864023&password=304982&type=m3u_plus&output=ts
+2026-04-11 10:42:18	190.107.161.171	GET	VLC/3.0.21 LibVLC/3.0.21	/get.php?username=864023&password=304982&type=m3u_plus&output=ts
+2026-04-11 10:42:18	190.107.161.171	GET	VLC/3.0.21 LibVLC/3.0.21	/get.php?username=864023&password=304982&type=m3u_plus&output=ts
+2026-04-11 10:54:20	85.242.182.198	GET	Dalvik/2.1.0 (Linux; U; Android 14; Android Build/Android)	/get.php?username=864023&password=304982&type=m3u_plus&output=ts/get.php?username=&password=&type=m3u_plus&output=ts
+2026-04-11 11:00:04	85.242.182.198	GET	Dalvik/2.1.0 (Linux; U; Android 14; Android Build/Android)	/get.php?username=864023&password=304982&type=m3u_plus&output=m3u8/get.php?username=&password=&type=m3u_plus&output=ts
+2026-04-11 11:02:16	85.242.182.198	GET	Dalvik/2.1.0 (Linux; U; Android 14; Android Build/Android)	/get.php?username=864023&password=304982&type=m3u_plus&output=ts/get.php?username=&password=&type=m3u_plus&output=ts
+2026-04-11 11:38:57	85.242.182.198	GET	Dalvik/2.1.0 (Linux; U; Android 14; Android Build/Android)	/get.php?username=864023&password=304982&type=m3u_plus&output=ts/get.php?username=&password=&type=m3u_plus&output=ts
+2026-04-11 11:40:26	85.242.182.198	GET	Dalvik/2.1.0 (Linux; U; Android 14; Android Build/Android)	/get.php?username=864023&password=304982&type=m3u_plus&output=ts/get.php?username=&password=&type=m3u_plus&output=ts
+2026-04-11 11:40:32	85.242.182.198	GET	Dalvik/2.1.0 (Linux; U; Android 14; Android Build/Android)	/get.php?username=864023&password=304982&type=m3u_plus&output=ts/get.php?username=&password=&type=m3u_plus&output=ts
+2026-04-11 11:44:26	85.242.182.198	GET	Dalvik/2.1.0 (Linux; U; Android 14; Android Build/Android)	/get.php?username=864023&password=304982&type=m3u_plus&output=ts/get.php?username=&password=&type=m3u_plus&output=ts
+2026-04-11 11:44:37	85.242.182.198	GET	Dalvik/2.1.0 (Linux; U; Android 14; Android Build/Android)	/get.php?username=864023&password=304982&type=m3u_plus&output=ts/get.php?username=&password=&type=m3u_plus&output=ts
+2026-04-11 11:47:05	190.107.161.171	GET	VLC/3.0.21 LibVLC/3.0.21	/get.php?username=clienteportugal&password=clienteportugal&type=m3u_plus&output=ts
+2026-04-11 11:47:08	190.107.161.171	GET	VLC/3.0.21 LibVLC/3.0.21	/get.php?username=clienteportugal&password=clienteportugal&type=m3u_plus&output=ts
+2026-04-11 11:47:43	190.107.161.171	GET	VLC/3.0.21 LibVLC/3.0.21	/get.php?username=clienteportugal&password=clienteportugal&type=m3u_plus&output=ts
+2026-04-11 12:33:39	85.242.182.198	GET	Dalvik/2.1.0 (Linux; U; Android 14; Android Build/Android)	/get.php?username=864023&password=304982&type=m3u_plus&output=ts/get.php?username=&password=&type=m3u_plus&output=ts
+2026-04-11 12:43:03	85.242.182.198	GET	Dalvik/2.1.0 (Linux; U; Android 14; Android Build/Android)	/get.php?username=864023&password=304982&type=m3u_plus&output=ts/get.php?username=&password=&type=m3u_plus&output=ts
+2026-04-11 12:46:54	85.242.182.198	GET	Dalvik/2.1.0 (Linux; U; Android 14; Android Build/Android)	/get.php?username=864023&password=304982&type=m3u_plus&output=ts/get.php?username=&password=&type=m3u_plus&output=ts
+2026-04-11 13:04:18	85.242.182.198	GET	Dalvik/2.1.0 (Linux; U; Android 14; Android Build/Android)	/get.php?username=864023&password=304982&type=m3u_plus&output=ts/get.php?username=&password=&type=m3u_plus&output=ts
+2026-04-11 13:32:44	85.242.182.198	GET	Dalvik/2.1.0 (Linux; U; Android 14; Android Build/Android)	/get.php?username=864023&password=304982&type=m3u_plus&output=ts/get.php?username=&password=&type=m3u_plus&output=ts
+2026-04-11 13:32:52	85.242.182.198	GET	Dalvik/2.1.0 (Linux; U; Android 14; Android Build/Android)	/get.php?username=864023&password=304982&type=m3u_plus&output=ts/get.php?username=&password=&type=m3u_plus&output=ts
+2026-04-11 14:22:10	85.242.182.198	GET	Dalvik/2.1.0 (Linux; U; Android 14; Android Build/Android)	/get.php?username=864023&password=304982&type=m3u_plus&output=ts/get.php?username=&password=&type=m3u_plus&output=ts
+2026-04-11 14:44:02	85.242.182.198	GET	Dalvik/2.1.0 (Linux; U; Android 14; Android Build/Android)	/get.php?username=864023&password=304982&type=m3u_plus&output=ts/get.php?username=&password=&type=m3u_plus&output=ts
+2026-04-11 15:03:22	85.242.182.198	GET	Dalvik/2.1.0 (Linux; U; Android 14; Android Build/Android)	/get.php?username=864023&password=304982&type=m3u_plus&output=ts/get.php?username=&password=&type=m3u_plus&output=ts
+2026-04-11 15:23:56	85.242.182.198	GET	Dalvik/2.1.0 (Linux; U; Android 14; Android Build/Android)	/get.php?username=864023&password=304982&type=m3u_plus&output=ts/get.php?username=&password=&type=m3u_plus&output=ts
+2026-04-11 16:39:12	85.242.182.198	GET	Dalvik/2.1.0 (Linux; U; Android 14; Android Build/Android)	/get.php?username=864023&password=304982&type=m3u_plus&output=ts/get.php?username=&password=&type=m3u_plus&output=ts
+2026-04-11 16:57:36	85.242.182.198	GET	Dalvik/2.1.0 (Linux; U; Android 14; Android Build/Android)	/get.php?username=864023&password=304982&type=m3u_plus&output=ts/get.php?username=&password=&type=m3u_plus&output=ts
+2026-04-11 17:09:22	85.242.182.198	GET	Dalvik/2.1.0 (Linux; U; Android 14; Android Build/Android)	/get.php?username=864023&password=304982&type=m3u_plus&output=ts/get.php?username=&password=&type=m3u_plus&output=ts
+2026-04-11 17:14:49	85.242.182.198	GET	Dalvik/2.1.0 (Linux; U; Android 14; Android Build/Android)	/get.php?username=864023&password=304982&type=m3u_plus&output=ts/get.php?username=&password=&type=m3u_plus&output=ts
+2026-04-11 18:17:36	85.242.182.198	GET	Dalvik/2.1.0 (Linux; U; Android 14; Android Build/Android)	/get.php?username=864023&password=304982&type=m3u_plus&output=ts/get.php?username=&password=&type=m3u_plus&output=ts
+2026-04-11 19:20:02	85.242.182.198	GET	Dalvik/2.1.0 (Linux; U; Android 14; Android Build/Android)	/get.php?username=864023&password=304982&type=m3u_plus&output=ts/get.php?username=&password=&type=m3u_plus&output=ts
+2026-04-12 04:23:10	85.242.182.198	GET	Dalvik/2.1.0 (Linux; U; Android 14; Android Build/Android)	/get.php?username=864023&password=304982&type=m3u_plus&output=ts/get.php?username=&password=&type=m3u_plus&output=ts
+2026-04-12 04:23:19	85.242.182.198	GET	Dalvik/2.1.0 (Linux; U; Android 14; Android Build/Android)	/get.php?username=864023&password=304982&type=m3u_plus&output=ts/get.php?username=&password=&type=m3u_plus&output=ts
+2026-04-12 07:51:53	85.242.182.198	GET	Dalvik/2.1.0 (Linux; U; Android 14; Android Build/Android)	/get.php?username=864023&password=304982&type=m3u_plus&output=ts/get.php?username=&password=&type=m3u_plus&output=ts
+2026-04-12 10:40:13	189.37.77.242	GET	Mozilla/5.0 (Web0S; Linux/SmartTV) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.6099.270 Safari/537.36 WebAppManager	/get.php?username=testebr&password=testebr&type=m3u_plus&output=ts
+2026-04-12 11:38:13	85.242.182.198	GET	Dalvik/2.1.0 (Linux; U; Android 14; Android Build/Android)	/get.php?username=864023&password=304982&type=m3u_plus&output=ts/get.php?username=&password=&type=m3u_plus&output=ts
+2026-04-12 11:38:20	85.242.182.198	GET	Dalvik/2.1.0 (Linux; U; Android 14; Android Build/Android)	/get.php?username=864023&password=304982&type=m3u_plus&output=ts/get.php?username=&password=&type=m3u_plus&output=ts
+2026-04-12 11:41:25	85.242.182.198	GET	Dalvik/2.1.0 (Linux; U; Android 14; Android Build/Android)	/get.php?username=864023&password=304982&type=m3u_plus&output=ts/get.php?username=&password=&type=m3u_plus&output=ts
+2026-04-12 11:41:30	85.242.182.198	GET	Dalvik/2.1.0 (Linux; U; Android 14; Android Build/Android)	/get.php?username=864023&password=304982&type=m3u_plus&output=ts/get.php?username=&password=&type=m3u_plus&output=ts
+2026-04-12 19:13:39	187.40.10.1	GET	Mozilla/5.0 (Web0S; Linux/SmartTV) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/94.0.4606.128 Safari/537.36 WebAppManager	/get.php?username=juniorbr&password=juniorbr&type=m3u_plus&output=m3u8
+2026-04-12 19:56:19	191.38.62.116	GET	WhatsApp/2.23.20.0	/get.php?username=clienteportugal&password=clienteportugal&type=m3u_plus&output=ts
+2026-04-12 19:57:30	85.242.182.198	GET	Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36	/get.php?username=clienteportugal&password=clienteportugal&type=m3u_plus&output=ts
+2026-04-12 20:33:27	191.38.62.116	GET	Dalvik/2.1.0 (Linux; U; Android 16; CPH2727 Build/BP2A.250605.015)	/get.php?username=840356&password=591403&type=m3u_plus&output=ts
+2026-04-12 20:45:14	191.38.62.116	GET	WhatsApp/2.23.20.0	/get.php?username=clienteportugal&password=clienteportugal&type=m3u_plus&output=m3u8
+2026-04-13 07:01:42	187.40.10.1	GET	Mozilla/5.0 (Web0S; Linux/SmartTV) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/94.0.4606.128 Safari/537.36 WebAppManager	/get.php?username=juniorbr&password=juniorbr&type=m3u_plus&output=m3u8
+2026-04-13 07:03:53	187.40.10.1	GET	Mozilla/5.0 (Web0S; Linux/SmartTV) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/94.0.4606.128 Safari/537.36 WebAppManager	/get.php?username=juniorbr&password=juniorbr&type=m3u_plus&output=m3u8
+2026-04-13 07:05:06	187.40.10.1	GET	Mozilla/5.0 (Web0S; Linux/SmartTV) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/94.0.4606.128 Safari/537.36 WebAppManager	/get.php?username=juniorbr&password=juniorbr&type=m3u_plus&output=m3u8
+2026-04-13 08:32:34	85.242.182.198	GET	Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36	/get.php?username=clienteportugal&password=clienteportugal&type=m3u_plus&output=m3u8
+2026-04-13 08:36:20	85.242.182.198	GET	Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36	/get.php?username=clienteportugal&password=clienteportugal&type=m3u_plus&output=m3u8
+2026-04-14 18:33:45	187.19.184.185	GET	Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36	/get.php?username=364382&password=673523&type=m3u_plus&output=ts

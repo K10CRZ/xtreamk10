@@ -1,0 +1,1144 @@
+{
+    "ok": true,
+    "generated_at": "2026-02-26T20:18:59-03:00",
+    "m3u_url": "https://testepainelteste.cyberplayer.com.br/get.php?type=m3u_plus&output=ts&username=896573&password=793281",
+    "sitemap_url": "https://mi.tv/br/sitemap",
+    "min_score": 70,
+    "min_gap": 10,
+    "aliases_file": "/home2/cyberpla/testepainelteste.cyberplayer.com.br/mitv_aliases.json",
+    "max_unmatched": 200,
+    "with_tvg_id_count": 342,
+    "channels_found": 825,
+    "count_mapped": 230,
+    "count_unmatched": 112,
+    "map": {
+        "1": "globo-hd",
+        "2": "globo-hd",
+        "3": "globo-hd",
+        "6": "sportv",
+        "7": "espn",
+        "8": "espn-2",
+        "9": "espn",
+        "10": "espn",
+        "11": "espn",
+        "12": "sbt",
+        "13": "sbt",
+        "14": "discovery-science",
+        "15": "discovery-theater-hd",
+        "16": "viva",
+        "17": "viva",
+        "18": "viva",
+        "20": "sportv",
+        "22": "discovery",
+        "23": "a-e",
+        "24": "a-e",
+        "25": "a-e",
+        "26": "a-e",
+        "27": "a-e",
+        "28": "hbo",
+        "29": "globo-news",
+        "36": "globo-hd",
+        "37": "globo-hd",
+        "38": "band",
+        "39": "band",
+        "40": "band",
+        "41": "band",
+        "42": "band",
+        "43": "band",
+        "44": "band",
+        "45": "band",
+        "46": "band",
+        "47": "band",
+        "48": "band",
+        "49": "band",
+        "50": "band",
+        "51": "band",
+        "52": "band",
+        "53": "band",
+        "54": "band",
+        "55": "gnt",
+        "56": "tlc",
+        "57": "premiere-3",
+        "58": "premiere-3",
+        "59": "premiere-3",
+        "60": "premiere-3",
+        "61": "premiere-3",
+        "62": "premiere-3",
+        "63": "premiere-3",
+        "64": "premiere-3",
+        "65": "premiere-3",
+        "66": "premiere-3",
+        "67": "premiere-3",
+        "68": "premiere-3",
+        "69": "premiere-3",
+        "70": "premiere-3",
+        "71": "espn",
+        "74": "off",
+        "75": "hbo",
+        "76": "hbo",
+        "77": "hbo",
+        "78": "cnn-brasil",
+        "79": "axn",
+        "80": "premiere-3",
+        "81": "premiere-2-hd",
+        "82": "premiere-3",
+        "83": "premiere-4",
+        "84": "cinemax",
+        "85": "cinemax",
+        "86": "studio-universal",
+        "87": "studio-universal",
+        "88": "studio-universal",
+        "89": "studio-universal",
+        "90": "studio-universal",
+        "91": "tcm",
+        "92": "tcm",
+        "93": "tcm",
+        "94": "tcm",
+        "95": "tnt",
+        "104": "universal",
+        "105": "universal",
+        "106": "universal",
+        "107": "universal",
+        "108": "universal",
+        "109": "universal",
+        "110": "universal",
+        "111": "universal",
+        "112": "universal",
+        "113": "universal",
+        "114": "tnt-series",
+        "115": "sbt",
+        "116": "dogtv",
+        "117": "cnn-brasil",
+        "118": "cnn-brasil",
+        "119": "bh-news-tv",
+        "120": "bh-news-tv",
+        "121": "globo-news",
+        "122": "gnt",
+        "123": "gnt",
+        "124": "gnt",
+        "125": "gnt",
+        "126": "gnt",
+        "127": "gnt",
+        "128": "gnt",
+        "129": "animal-planet",
+        "130": "animal-planet",
+        "131": "animal-planet",
+        "132": "animal-planet",
+        "133": "animal-planet",
+        "136": "gloob",
+        "137": "gloob",
+        "138": "gloob",
+        "139": "gloob",
+        "140": "gloob",
+        "141": "gloob",
+        "142": "gloob",
+        "143": "amc-brasil",
+        "144": "amc-brasil",
+        "145": "amc-brasil",
+        "146": "amc-brasil",
+        "147": "amc-brasil",
+        "148": "canal-brasil",
+        "149": "canal-brasil",
+        "150": "canal-brasil",
+        "151": "axn",
+        "152": "axn",
+        "153": "axn",
+        "154": "axn",
+        "155": "axn",
+        "156": "axn",
+        "157": "tnt-series",
+        "160": "discovery-turbo",
+        "161": "discovery-world-hd",
+        "162": "record",
+        "163": "record",
+        "164": "record",
+        "165": "record",
+        "166": "record",
+        "167": "record",
+        "168": "record",
+        "169": "record",
+        "170": "record",
+        "171": "record",
+        "172": "record",
+        "173": "record",
+        "174": "record",
+        "175": "record",
+        "176": "record",
+        "177": "record",
+        "178": "record",
+        "188": "discovery-kids",
+        "210": "warner-channel",
+        "211": "warner-channel",
+        "212": "warner-channel",
+        "213": "warner-channel",
+        "214": "warner-channel",
+        "216": "band-news",
+        "217": "band-news",
+        "218": "band-news",
+        "219": "band-news",
+        "220": "hgtv",
+        "221": "hgtv",
+        "222": "hgtv",
+        "223": "hgtv",
+        "229": "space",
+        "230": "space",
+        "251": "record-news",
+        "252": "record-news",
+        "253": "bis-hd",
+        "254": "bis-hd",
+        "255": "bis-hd",
+        "256": "bis-hd",
+        "257": "rede-gospel",
+        "258": "rede-gospel",
+        "259": "rede-gospel",
+        "260": "rede-gospel",
+        "272": "record-news",
+        "273": "record-news",
+        "274": "bis-hd",
+        "275": "bis-hd",
+        "276": "bis-hd",
+        "277": "bis-hd",
+        "278": "rede-gospel",
+        "279": "rede-gospel",
+        "280": "rede-gospel",
+        "281": "rede-gospel",
+        "282": "sbt",
+        "283": "sbt",
+        "284": "sbt",
+        "285": "sbt",
+        "286": "sbt",
+        "287": "sbt",
+        "288": "sbt",
+        "289": "sbt",
+        "290": "sbt",
+        "291": "sbt",
+        "292": "sbt",
+        "293": "sbt",
+        "294": "sbt",
+        "295": "sbt",
+        "296": "sbt",
+        "297": "sbt",
+        "298": "sbt",
+        "299": "sbt",
+        "300": "sbt",
+        "301": "sbt",
+        "302": "sbt",
+        "303": "sbt",
+        "304": "sbt",
+        "305": "sbt",
+        "306": "sbt",
+        "307": "sbt",
+        "308": "sbt",
+        "309": "sbt",
+        "310": "combate",
+        "311": "combate",
+        "312": "combate",
+        "313": "combate",
+        "318": "fishtv",
+        "319": "fishtv",
+        "320": "fishtv",
+        "326": "disney",
+        "330": "cartoon-network-brazil-hd",
+        "336": "sexy-hot",
+        "337": "sexy-hot",
+        "338": "sexy-hot"
+    },
+    "unmatched": [
+        {
+            "tvg_id": "4",
+            "name": "RECORD PLUS",
+            "best_guess": "record",
+            "score": 67,
+            "second_score": 67,
+            "token_common": 1
+        },
+        {
+            "tvg_id": "5",
+            "name": "RECORD PLUS 2",
+            "best_guess": "record",
+            "score": 67,
+            "second_score": 67,
+            "token_common": 1
+        },
+        {
+            "tvg_id": "19",
+            "name": "CANÇÃO NOVA",
+            "best_guess": "canc-o-nova",
+            "score": 50,
+            "second_score": 50,
+            "token_common": 1
+        },
+        {
+            "tvg_id": "21",
+            "name": "TELE CINE ACTION",
+            "best_guess": "telecine-action",
+            "score": 40,
+            "second_score": 40,
+            "token_common": 1
+        },
+        {
+            "tvg_id": "30",
+            "name": "PREMIERE RETRO",
+            "best_guess": "premiere-3",
+            "score": 67,
+            "second_score": 67,
+            "token_common": 1
+        },
+        {
+            "tvg_id": "31",
+            "name": "PREMIERE RETRO",
+            "best_guess": "premiere-3",
+            "score": 67,
+            "second_score": 67,
+            "token_common": 1
+        },
+        {
+            "tvg_id": "32",
+            "name": "PREMIERE RETRO",
+            "best_guess": "premiere-3",
+            "score": 67,
+            "second_score": 67,
+            "token_common": 1
+        },
+        {
+            "tvg_id": "33",
+            "name": "PREMIERE RETRO",
+            "best_guess": "premiere-3",
+            "score": 67,
+            "second_score": 67,
+            "token_common": 1
+        },
+        {
+            "tvg_id": "34",
+            "name": "PREMIERE RETRO",
+            "best_guess": "premiere-3",
+            "score": 67,
+            "second_score": 67,
+            "token_common": 1
+        },
+        {
+            "tvg_id": "35",
+            "name": "PREMIERE RETRO",
+            "best_guess": "premiere-3",
+            "score": 67,
+            "second_score": 67,
+            "token_common": 1
+        },
+        {
+            "tvg_id": "72",
+            "name": "TELE CINE FUN",
+            "best_guess": "telecine-fun",
+            "score": 40,
+            "second_score": 40,
+            "token_common": 1
+        },
+        {
+            "tvg_id": "73",
+            "name": "POLISHOP",
+            "best_guess": null,
+            "score": -1,
+            "second_score": -1,
+            "token_common": 0
+        },
+        {
+            "tvg_id": "96",
+            "name": "USA",
+            "best_guess": null,
+            "score": -1,
+            "second_score": -1,
+            "token_common": 0
+        },
+        {
+            "tvg_id": "97",
+            "name": "USA",
+            "best_guess": null,
+            "score": -1,
+            "second_score": -1,
+            "token_common": 0
+        },
+        {
+            "tvg_id": "98",
+            "name": "USA",
+            "best_guess": null,
+            "score": -1,
+            "second_score": -1,
+            "token_common": 0
+        },
+        {
+            "tvg_id": "99",
+            "name": "USA",
+            "best_guess": null,
+            "score": -1,
+            "second_score": -1,
+            "token_common": 0
+        },
+        {
+            "tvg_id": "100",
+            "name": "TNT NOVELAS",
+            "best_guess": "tnt",
+            "score": 67,
+            "second_score": 67,
+            "token_common": 1
+        },
+        {
+            "tvg_id": "101",
+            "name": "TNT NOVELAS",
+            "best_guess": "tnt",
+            "score": 67,
+            "second_score": 67,
+            "token_common": 1
+        },
+        {
+            "tvg_id": "102",
+            "name": "TNT NOVELAS",
+            "best_guess": "tnt",
+            "score": 67,
+            "second_score": 67,
+            "token_common": 1
+        },
+        {
+            "tvg_id": "103",
+            "name": "TNT NOVELAS",
+            "best_guess": "tnt",
+            "score": 67,
+            "second_score": 67,
+            "token_common": 1
+        },
+        {
+            "tvg_id": "134",
+            "name": "TV RATIMBUM",
+            "best_guess": null,
+            "score": -1,
+            "second_score": -1,
+            "token_common": 0
+        },
+        {
+            "tvg_id": "135",
+            "name": "TV RATIMBUM",
+            "best_guess": null,
+            "score": -1,
+            "second_score": -1,
+            "token_common": 0
+        },
+        {
+            "tvg_id": "158",
+            "name": "TELE CINE PIPOCA",
+            "best_guess": "telecine-pipoca",
+            "score": 40,
+            "second_score": 40,
+            "token_common": 1
+        },
+        {
+            "tvg_id": "159",
+            "name": "TELE CINE PIPOCA FHD",
+            "best_guess": "telecine-pipoca",
+            "score": 40,
+            "second_score": 40,
+            "token_common": 1
+        },
+        {
+            "tvg_id": "179",
+            "name": "TELE CINE CULT",
+            "best_guess": "telecine-cult",
+            "score": 40,
+            "second_score": 40,
+            "token_common": 1
+        },
+        {
+            "tvg_id": "180",
+            "name": "TELE CINE CULT FHD",
+            "best_guess": "telecine-cult",
+            "score": 40,
+            "second_score": 40,
+            "token_common": 1
+        },
+        {
+            "tvg_id": "181",
+            "name": "TELE CINE FUN HD",
+            "best_guess": "telecine-fun",
+            "score": 40,
+            "second_score": 40,
+            "token_common": 1
+        },
+        {
+            "tvg_id": "182",
+            "name": "TELE CINE FUN FHD",
+            "best_guess": "telecine-fun",
+            "score": 40,
+            "second_score": 40,
+            "token_common": 1
+        },
+        {
+            "tvg_id": "183",
+            "name": "TELE CINE TOUCH",
+            "best_guess": "telecine-touch",
+            "score": 40,
+            "second_score": 40,
+            "token_common": 1
+        },
+        {
+            "tvg_id": "184",
+            "name": "TELE CINE PREMIUM",
+            "best_guess": "telecine-premium",
+            "score": 40,
+            "second_score": 40,
+            "token_common": 1
+        },
+        {
+            "tvg_id": "185",
+            "name": "TELE CINE PREMIUM FHD",
+            "best_guess": "telecine-premium",
+            "score": 40,
+            "second_score": 40,
+            "token_common": 1
+        },
+        {
+            "tvg_id": "186",
+            "name": "TELE CINE ACTION FHD",
+            "best_guess": "telecine-action",
+            "score": 40,
+            "second_score": 40,
+            "token_common": 1
+        },
+        {
+            "tvg_id": "187",
+            "name": "TELE CINE ACTION HD",
+            "best_guess": "telecine-action",
+            "score": 40,
+            "second_score": 40,
+            "token_common": 1
+        },
+        {
+            "tvg_id": "189",
+            "name": "TELE CINE TOUCH HD",
+            "best_guess": "telecine-touch",
+            "score": 40,
+            "second_score": 40,
+            "token_common": 1
+        },
+        {
+            "tvg_id": "190",
+            "name": "TELE CINE TOUCH FHD",
+            "best_guess": "telecine-touch",
+            "score": 40,
+            "second_score": 40,
+            "token_common": 1
+        },
+        {
+            "tvg_id": "191",
+            "name": "SONY CHANNEL",
+            "best_guess": "sony",
+            "score": 67,
+            "second_score": 67,
+            "token_common": 1
+        },
+        {
+            "tvg_id": "192",
+            "name": "SONY CHANNEL",
+            "best_guess": "sony",
+            "score": 67,
+            "second_score": 67,
+            "token_common": 1
+        },
+        {
+            "tvg_id": "193",
+            "name": "SONY CHANNEL",
+            "best_guess": "sony",
+            "score": 67,
+            "second_score": 67,
+            "token_common": 1
+        },
+        {
+            "tvg_id": "194",
+            "name": "SONY CHANNEL",
+            "best_guess": "sony",
+            "score": 67,
+            "second_score": 67,
+            "token_common": 1
+        },
+        {
+            "tvg_id": "195",
+            "name": "SONY CHANNEL",
+            "best_guess": "sony",
+            "score": 67,
+            "second_score": 67,
+            "token_common": 1
+        },
+        {
+            "tvg_id": "196",
+            "name": "SONY CHANNEL",
+            "best_guess": "sony",
+            "score": 67,
+            "second_score": 67,
+            "token_common": 1
+        },
+        {
+            "tvg_id": "197",
+            "name": "SONY CHANNEL",
+            "best_guess": "sony",
+            "score": 67,
+            "second_score": 67,
+            "token_common": 1
+        },
+        {
+            "tvg_id": "198",
+            "name": "SONY CHANNEL",
+            "best_guess": "sony",
+            "score": 67,
+            "second_score": 67,
+            "token_common": 1
+        },
+        {
+            "tvg_id": "199",
+            "name": "GLOBO PLAY NOVELAS",
+            "best_guess": "globo-sp",
+            "score": 50,
+            "second_score": 50,
+            "token_common": 1
+        },
+        {
+            "tvg_id": "200",
+            "name": "GLOBO PLAY NOVELAS",
+            "best_guess": "globo-sp",
+            "score": 50,
+            "second_score": 50,
+            "token_common": 1
+        },
+        {
+            "tvg_id": "201",
+            "name": "GLOBO PLAY NOVELAS",
+            "best_guess": "globo-sp",
+            "score": 50,
+            "second_score": 50,
+            "token_common": 1
+        },
+        {
+            "tvg_id": "202",
+            "name": "MEGA PIX",
+            "best_guess": "mega-tv-brazil",
+            "score": 50,
+            "second_score": 50,
+            "token_common": 1
+        },
+        {
+            "tvg_id": "203",
+            "name": "TNT SPORTS",
+            "best_guess": "tnt",
+            "score": 67,
+            "second_score": 67,
+            "token_common": 1
+        },
+        {
+            "tvg_id": "204",
+            "name": "TNT SPORTS",
+            "best_guess": "tnt",
+            "score": 67,
+            "second_score": 67,
+            "token_common": 1
+        },
+        {
+            "tvg_id": "205",
+            "name": "TNT SPORTS",
+            "best_guess": "tnt",
+            "score": 67,
+            "second_score": 67,
+            "token_common": 1
+        },
+        {
+            "tvg_id": "206",
+            "name": "TNT SPORTS",
+            "best_guess": "tnt",
+            "score": 67,
+            "second_score": 67,
+            "token_common": 1
+        },
+        {
+            "tvg_id": "207",
+            "name": "TNT SPORTS",
+            "best_guess": "tnt",
+            "score": 67,
+            "second_score": 67,
+            "token_common": 1
+        },
+        {
+            "tvg_id": "208",
+            "name": "TNT SPORTS",
+            "best_guess": "tnt",
+            "score": 67,
+            "second_score": 67,
+            "token_common": 1
+        },
+        {
+            "tvg_id": "209",
+            "name": "TNT SPORTS",
+            "best_guess": "tnt",
+            "score": 67,
+            "second_score": 67,
+            "token_common": 1
+        },
+        {
+            "tvg_id": "215",
+            "name": "REDE BRASIL",
+            "best_guess": null,
+            "score": -1,
+            "second_score": -1,
+            "token_common": 0
+        },
+        {
+            "tvg_id": "224",
+            "name": "REDE TV 1",
+            "best_guess": null,
+            "score": -1,
+            "second_score": -1,
+            "token_common": 0
+        },
+        {
+            "tvg_id": "225",
+            "name": "REDE TV 2",
+            "best_guess": null,
+            "score": -1,
+            "second_score": -1,
+            "token_common": 0
+        },
+        {
+            "tvg_id": "226",
+            "name": "REDE TV 3",
+            "best_guess": null,
+            "score": -1,
+            "second_score": -1,
+            "token_common": 0
+        },
+        {
+            "tvg_id": "227",
+            "name": "REDE TV 4",
+            "best_guess": null,
+            "score": -1,
+            "second_score": -1,
+            "token_common": 0
+        },
+        {
+            "tvg_id": "228",
+            "name": "REDE TV 5",
+            "best_guess": null,
+            "score": -1,
+            "second_score": -1,
+            "token_common": 0
+        },
+        {
+            "tvg_id": "231",
+            "name": "CAZÉ TV",
+            "best_guess": null,
+            "score": -1,
+            "second_score": -1,
+            "token_common": 0
+        },
+        {
+            "tvg_id": "232",
+            "name": "BBB 2026 CAM 1",
+            "best_guess": null,
+            "score": -1,
+            "second_score": -1,
+            "token_common": 0
+        },
+        {
+            "tvg_id": "233",
+            "name": "BBB 2026 CAM 2",
+            "best_guess": null,
+            "score": -1,
+            "second_score": -1,
+            "token_common": 0
+        },
+        {
+            "tvg_id": "234",
+            "name": "BBB 2026 CAM 3",
+            "best_guess": null,
+            "score": -1,
+            "second_score": -1,
+            "token_common": 0
+        },
+        {
+            "tvg_id": "235",
+            "name": "BBB 2026 CAM 4",
+            "best_guess": null,
+            "score": -1,
+            "second_score": -1,
+            "token_common": 0
+        },
+        {
+            "tvg_id": "236",
+            "name": "BBB 2026 CAM 5",
+            "best_guess": null,
+            "score": -1,
+            "second_score": -1,
+            "token_common": 0
+        },
+        {
+            "tvg_id": "237",
+            "name": "BBB 2026 CAM 6",
+            "best_guess": null,
+            "score": -1,
+            "second_score": -1,
+            "token_common": 0
+        },
+        {
+            "tvg_id": "238",
+            "name": "BBB 2026 CAM 7",
+            "best_guess": null,
+            "score": -1,
+            "second_score": -1,
+            "token_common": 0
+        },
+        {
+            "tvg_id": "239",
+            "name": "BBB 2026 CAM 8",
+            "best_guess": null,
+            "score": -1,
+            "second_score": -1,
+            "token_common": 0
+        },
+        {
+            "tvg_id": "240",
+            "name": "HISTORY",
+            "best_guess": "history-channel",
+            "score": 67,
+            "second_score": 67,
+            "token_common": 1
+        },
+        {
+            "tvg_id": "241",
+            "name": "HISTORY",
+            "best_guess": "history-channel",
+            "score": 67,
+            "second_score": 67,
+            "token_common": 1
+        },
+        {
+            "tvg_id": "242",
+            "name": "HISTORY",
+            "best_guess": "history-channel",
+            "score": 67,
+            "second_score": 67,
+            "token_common": 1
+        },
+        {
+            "tvg_id": "243",
+            "name": "HISTORY",
+            "best_guess": "history-channel",
+            "score": 67,
+            "second_score": 67,
+            "token_common": 1
+        },
+        {
+            "tvg_id": "244",
+            "name": "HISTORY",
+            "best_guess": "history-channel",
+            "score": 67,
+            "second_score": 67,
+            "token_common": 1
+        },
+        {
+            "tvg_id": "245",
+            "name": "HISTORY",
+            "best_guess": "history-channel",
+            "score": 67,
+            "second_score": 67,
+            "token_common": 1
+        },
+        {
+            "tvg_id": "246",
+            "name": "HISTORY",
+            "best_guess": "history-channel",
+            "score": 67,
+            "second_score": 67,
+            "token_common": 1
+        },
+        {
+            "tvg_id": "247",
+            "name": "HISTORY",
+            "best_guess": "history-channel",
+            "score": 67,
+            "second_score": 67,
+            "token_common": 1
+        },
+        {
+            "tvg_id": "248",
+            "name": "HISTORY 2",
+            "best_guess": "history-channel",
+            "score": 67,
+            "second_score": 67,
+            "token_common": 1
+        },
+        {
+            "tvg_id": "249",
+            "name": "HISTORY 2",
+            "best_guess": "history-channel",
+            "score": 67,
+            "second_score": 67,
+            "token_common": 1
+        },
+        {
+            "tvg_id": "250",
+            "name": "AGRO +",
+            "best_guess": null,
+            "score": -1,
+            "second_score": -1,
+            "token_common": 0
+        },
+        {
+            "tvg_id": "261",
+            "name": "HISTORY",
+            "best_guess": "history-channel",
+            "score": 67,
+            "second_score": 67,
+            "token_common": 1
+        },
+        {
+            "tvg_id": "262",
+            "name": "HISTORY",
+            "best_guess": "history-channel",
+            "score": 67,
+            "second_score": 67,
+            "token_common": 1
+        },
+        {
+            "tvg_id": "263",
+            "name": "HISTORY",
+            "best_guess": "history-channel",
+            "score": 67,
+            "second_score": 67,
+            "token_common": 1
+        },
+        {
+            "tvg_id": "264",
+            "name": "HISTORY",
+            "best_guess": "history-channel",
+            "score": 67,
+            "second_score": 67,
+            "token_common": 1
+        },
+        {
+            "tvg_id": "265",
+            "name": "HISTORY",
+            "best_guess": "history-channel",
+            "score": 67,
+            "second_score": 67,
+            "token_common": 1
+        },
+        {
+            "tvg_id": "266",
+            "name": "HISTORY",
+            "best_guess": "history-channel",
+            "score": 67,
+            "second_score": 67,
+            "token_common": 1
+        },
+        {
+            "tvg_id": "267",
+            "name": "HISTORY",
+            "best_guess": "history-channel",
+            "score": 67,
+            "second_score": 67,
+            "token_common": 1
+        },
+        {
+            "tvg_id": "268",
+            "name": "HISTORY",
+            "best_guess": "history-channel",
+            "score": 67,
+            "second_score": 67,
+            "token_common": 1
+        },
+        {
+            "tvg_id": "269",
+            "name": "HISTORY 2",
+            "best_guess": "history-channel",
+            "score": 67,
+            "second_score": 67,
+            "token_common": 1
+        },
+        {
+            "tvg_id": "270",
+            "name": "HISTORY 2",
+            "best_guess": "history-channel",
+            "score": 67,
+            "second_score": 67,
+            "token_common": 1
+        },
+        {
+            "tvg_id": "271",
+            "name": "AGRO +",
+            "best_guess": null,
+            "score": -1,
+            "second_score": -1,
+            "token_common": 0
+        },
+        {
+            "tvg_id": "314",
+            "name": "TRAVEL",
+            "best_guess": "travel-box-brazil",
+            "score": 50,
+            "second_score": 50,
+            "token_common": 1
+        },
+        {
+            "tvg_id": "315",
+            "name": "FASHIONTV",
+            "best_guess": null,
+            "score": -1,
+            "second_score": -1,
+            "token_common": 0
+        },
+        {
+            "tvg_id": "316",
+            "name": "FASHIONTV",
+            "best_guess": null,
+            "score": -1,
+            "second_score": -1,
+            "token_common": 0
+        },
+        {
+            "tvg_id": "317",
+            "name": "FASHIONTV",
+            "best_guess": null,
+            "score": -1,
+            "second_score": -1,
+            "token_common": 0
+        },
+        {
+            "tvg_id": "321",
+            "name": "PARAMONT +",
+            "best_guess": null,
+            "score": -1,
+            "second_score": -1,
+            "token_common": 0
+        },
+        {
+            "tvg_id": "322",
+            "name": "PARAMONT +",
+            "best_guess": null,
+            "score": -1,
+            "second_score": -1,
+            "token_common": 0
+        },
+        {
+            "tvg_id": "323",
+            "name": "ARTE1",
+            "best_guess": null,
+            "score": -1,
+            "second_score": -1,
+            "token_common": 0
+        },
+        {
+            "tvg_id": "324",
+            "name": "ARTE1",
+            "best_guess": null,
+            "score": -1,
+            "second_score": -1,
+            "token_common": 0
+        },
+        {
+            "tvg_id": "325",
+            "name": "ARTE1",
+            "best_guess": null,
+            "score": -1,
+            "second_score": -1,
+            "token_common": 0
+        },
+        {
+            "tvg_id": "327",
+            "name": "BAND SPORTS",
+            "best_guess": "band-rj-hd",
+            "score": 67,
+            "second_score": 67,
+            "token_common": 1
+        },
+        {
+            "tvg_id": "328",
+            "name": "BAND SPORT",
+            "best_guess": "band-rj-hd",
+            "score": 67,
+            "second_score": 67,
+            "token_common": 1
+        },
+        {
+            "tvg_id": "329",
+            "name": "CARTOONITO",
+            "best_guess": null,
+            "score": -1,
+            "second_score": -1,
+            "token_common": 0
+        },
+        {
+            "tvg_id": "331",
+            "name": "TRACE BRASIL",
+            "best_guess": "trace-brazuca",
+            "score": 67,
+            "second_score": -1,
+            "token_common": 1
+        },
+        {
+            "tvg_id": "332",
+            "name": "DUM DUM",
+            "best_guess": null,
+            "score": -1,
+            "second_score": -1,
+            "token_common": 0
+        },
+        {
+            "tvg_id": "333",
+            "name": "DUM DUM",
+            "best_guess": null,
+            "score": -1,
+            "second_score": -1,
+            "token_common": 0
+        },
+        {
+            "tvg_id": "334",
+            "name": "DUM DUM",
+            "best_guess": null,
+            "score": -1,
+            "second_score": -1,
+            "token_common": 0
+        },
+        {
+            "tvg_id": "335",
+            "name": "DUM DUM",
+            "best_guess": null,
+            "score": -1,
+            "second_score": -1,
+            "token_common": 0
+        },
+        {
+            "tvg_id": "339",
+            "name": "SEXO VENUS",
+            "best_guess": "venus-tv-sd",
+            "score": 67,
+            "second_score": -1,
+            "token_common": 1
+        },
+        {
+            "tvg_id": "340",
+            "name": "SEXTREME 1",
+            "best_guess": "sextreme-brazil",
+            "score": 67,
+            "second_score": -1,
+            "token_common": 1
+        },
+        {
+            "tvg_id": "341",
+            "name": "SEXTREME2",
+            "best_guess": null,
+            "score": -1,
+            "second_score": -1,
+            "token_common": 0
+        },
+        {
+            "tvg_id": "342",
+            "name": "SEXTREME 3",
+            "best_guess": "sextreme-brazil",
+            "score": 67,
+            "second_score": -1,
+            "token_common": 1
+        }
+    ]
+}

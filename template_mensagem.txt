@@ -1,0 +1,25 @@
+Seu Acesso foi criado com sucesso!
+
+✅ *Usuário:* #username#
+✅ *Senha:* #password#
+🟠 *URL/Port:* #url#
+🔗 *Conexões:* #conexoes#
+🗓   *Valido até:* #exp_date#
+-----------------------------------------------------------------------------
+✅ *APLICATIVOS CYBER PLAYER*
+
+https://launchapp.cyberplayer.com.br/launch.php
+
+↪️ cyber_Player_Ibo_9Xtream: ( Código:  ( ********* )
+↪️ cyber_player_smarters:  ( Código: ( ********* )
+↪️ cyber_player_xciptv:  Código: ( ********* )
+-----------------------------------------------------------------------------
+🟠* #m3u_link#
+
+🟠* #m3u_link_hls#
+
+🟠* #m3u_encurtado#
+
+🟠* #m3u_hls_encurtado#
+
+🟠* #ssiptv_encurtado#

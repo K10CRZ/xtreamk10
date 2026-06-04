@@ -1,0 +1,117 @@
+<?php
+@ini_set('memory_limit', '512M');
+@set_time_limit(600);
+
+require_once(__DIR__ . '/mitv_importer.php');
+
+$mapFile = isset($_GET['map']) ? trim($_GET['map']) : (__DIR__ . '/mitv_channels_map.json');
+$dateStr = isset($_GET['date']) ? trim($_GET['date']) : '';
+$dryRun = !empty($_GET['dry_run']);
+
+$auto = !empty($_GET['auto']);
+$autoStepMinutes = isset($_GET['auto_step_minutes']) ? (int)$_GET['auto_step_minutes'] : 10;
+$autoSeed = isset($_GET['auto_seed']) ? (int)$_GET['auto_seed'] : 0;
+
+$limit = isset($_GET['limit']) ? (int)$_GET['limit'] : 0;
+
+$offset = isset($_GET['offset']) ? (int)$_GET['offset'] : 0;
+$delayMs = isset($_GET['delay_ms']) ? (int)$_GET['delay_ms'] : 0;
+
+try {
+    if (!is_file($mapFile)) {
+        throw new Exception('Mapa não encontrado. Gere primeiro em: /mitv_build_map.php');
+    }
+
+    $data = json_decode(file_get_contents($mapFile), true);
+    if (!is_array($data) || !isset($data['map']) || !is_array($data['map'])) {
+        throw new Exception('Mapa inválido: ' . $mapFile);
+    }
+
+    $map = $data['map'];
+
+    ksort($map);
+
+    if ($auto) {
+        if ($limit <= 0) {
+            $limit = 50;
+        }
+
+        if ($autoStepMinutes <= 0) {
+            $autoStepMinutes = 10;
+        }
+
+        $total = count($map);
+        $bucketCount = (int)ceil($total / max(1, $limit));
+        $stepSeconds = $autoStepMinutes * 60;
+        $bucketIndex = 0;
+
+        if ($bucketCount > 0) {
+            $bucketIndex = (int)(floor(time() / $stepSeconds) + $autoSeed) % $bucketCount;
+        }
+
+        $offset = $bucketIndex * $limit;
+    }
+
+    if ($offset < 0) {
+        $offset = 0;
+    }
+
+    $mapSlice = ($limit > 0) ? array_slice($map, $offset, $limit, true) : array_slice($map, $offset, null, true);
+
+    $results = [];
+    $ok = 0;
+    $fail = 0;
+
+    foreach ($mapSlice as $tvgId => $slug) {
+
+        try {
+            $res = mitv_import($slug, $tvgId, $dateStr, $dryRun);
+            $results[] = $res;
+            $ok++;
+        } catch (Throwable $e) {
+            $results[] = [
+                'ok' => false,
+                'slug' => $slug,
+                'channel_id' => $tvgId,
+                'error' => $e->getMessage(),
+            ];
+            $fail++;
+        }
+
+        if ($delayMs > 0) {
+            usleep($delayMs * 1000);
+        }
+    }
+
+    $countRan = count($results);
+    $nextOffset = $offset + $countRan;
+    $hasMore = $nextOffset < count($map);
+
+    header('Content-Type: application/json; charset=utf-8');
+    echo json_encode([
+        'ok' => $fail === 0,
+        'map_file' => $mapFile,
+        'date' => $dateStr !== '' ? $dateStr : null,
+        'dry_run' => $dryRun,
+        'auto' => $auto,
+        'auto_step_minutes' => $autoStepMinutes,
+        'auto_seed' => $autoSeed,
+        'offset' => $offset,
+        'limit' => $limit,
+        'delay_ms' => $delayMs,
+        'count_total' => count($map),
+        'count_ran' => $countRan,
+        'count_ok' => $ok,
+        'count_fail' => $fail,
+        'next_offset' => $hasMore ? $nextOffset : null,
+        'has_more' => $hasMore,
+        'results' => $results,
+    ], JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES | JSON_PRETTY_PRINT);
+} catch (Throwable $e) {
+    http_response_code(500);
+    header('Content-Type: application/json; charset=utf-8');
+    echo json_encode([
+        'ok' => false,
+        'error' => $e->getMessage(),
+    ], JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES | JSON_PRETTY_PRINT);
+}
